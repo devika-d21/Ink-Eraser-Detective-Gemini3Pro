@@ -1,0 +1,5 @@
+{
+  "name": "INK ERASER DETECTIVE",
+  "description": "An AI-powered Quality Control Inspector that analyzes paper images for ink residue and imperfections using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
